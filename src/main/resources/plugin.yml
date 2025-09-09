@@ -1,0 +1,5 @@
+main: com.ms.plugins.App
+name: NoFullBright
+version: 1.0.0
+description: Anti-fullbright checker for the configured worlds.
+api-version: "1.21"

@@ -1,0 +1,8 @@
+# NoFullBright configuration
+# worlds: list of world names where the anti-fullbright check runs
+# report-command: command executed on violation. You can use %player% and %world% placeholders.
+
+worlds:
+  - hardcore
+
+report-command: 'report %player% utilizzo della fullbright in %world%'
